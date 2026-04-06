@@ -27,8 +27,8 @@ Answers real business questions around retention, churn, revenue concentration, 
 | Metric | Finding |
 |---|---|
 | One-time buyer rate | ~97% of customers never placed a second order |
-| Top 20% customer revenue share | Top 20% of customers drive ~65% of total revenue |
-| Funnel drop-off | Largest leakage occurs post-delivery: only ~42% of delivered orders get a review |
+| Top 20% customer revenue share | Top 20% of customers drive ~62% of total revenue |
+| Funnel drop-off | Largest leakage occurs post-payment: ~3% of orders drop off |
 | Churn rate | Consistently above 90% across all monthly cohorts |
 | Delivery impact | Customers with delivery time >20 days show significantly lower repeat rates |
 
