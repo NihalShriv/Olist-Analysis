@@ -5,7 +5,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?logo=streamlit)
 ![SQL](https://img.shields.io/badge/SQL-Query%20Analysis-orange?logo=postgresql)
 
-**Live Dashboard → [Click Here](https://olist-analysis-pshpaj42juagxp68kw3tby.streamlit.app/))**
+**Live Dashboard → [Click Here](https://olist-analysis-pshpaj42juagxp68kw3tby.streamlit.app/)**
 
 An end-to-end customer analytics system built on the Olist Brazilian e-commerce dataset (~100K orders). 
 Answers real business questions around retention, churn, revenue concentration, and customer segmentation.
